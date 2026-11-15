@@ -11,13 +11,30 @@
             "id": "f76269a5102fcf08",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Fleeting notes/Rust book.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Rust book"
+            }
+          },
+          {
+            "id": "f5007c2bcd2bb1ec",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.0"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -179,11 +196,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f76269a5102fcf08",
+  "active": "f5007c2bcd2bb1ec",
   "lastOpenFiles": [
+    "Fleeting notes/Rust dashboard.md",
+    "Fleeting notes/Rust book.md",
     "Fleeting notes/Hardware control.md",
     "Fleeting notes/Set keyboard language.md",
-    "Fleeting notes/Rust dashboard.md",
     "Fleeting notes/Bluetooth control.md",
     "Fleeting notes/Asus controls.md",
     "Fleeting notes/Arch fan_curves.md",
@@ -211,7 +229,6 @@
     "Permanent notes/Kongruencia megoldhatóság feltétel.md",
     "Permanent notes/Kongruencia egyszerűsítése egy tényezővel.md",
     "Permanent notes/Két kongruenciából álló rendszer megoldása.md",
-    "Permanent notes/Kétismeretlenes diofantoszi egyenlet megoldhatósága.md",
     "Source Notes/Latex/Letx suite greek words cheatsheet.png",
     "Source Notes/Latex/Latex suite cheatsheet.png",
     "Source Notes/Matek/Elit oktatás - emelt matek felkészítő/Sorozatok",
