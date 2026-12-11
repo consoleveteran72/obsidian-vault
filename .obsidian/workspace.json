@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fleeting notes/Arandr.md",
+                "file": "Fleeting notes/Hardware control.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arandr"
+              "title": "Hardware control"
             }
           }
         ]
@@ -183,8 +183,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c14d413f1da6c7a9",
+  "active": "e42b88e5a1e71cfa",
   "lastOpenFiles": [
+    "Fleeting notes/Arch fan_curves.md",
     "Fleeting notes/Arandr.md",
     "Fleeting notes/Rust book.md",
     "Fleeting notes/Rust dashboard.md",
@@ -192,7 +193,6 @@
     "Fleeting notes/Set keyboard language.md",
     "Fleeting notes/Bluetooth control.md",
     "Fleeting notes/Asus controls.md",
-    "Fleeting notes/Arch fan_curves.md",
     "Organizational tools/Indexes/Index - Diszkrét matematika.md",
     "Organizational tools/Indexes/Index - Kalkulus.md",
     "Organizational tools/Indexes/Index - Lineáris algebra.md",

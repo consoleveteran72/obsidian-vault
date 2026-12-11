@@ -43,3 +43,5 @@ echo 60 > /sys/class/power_supply/BAT0/charge_control_end_threshold
 
 /sys/class/backlight
 /sys/class/leds
+
+hwmon4 - custom fan curve
