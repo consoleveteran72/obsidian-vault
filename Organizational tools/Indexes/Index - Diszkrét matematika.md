@@ -13,3 +13,4 @@
 [[Legnagyobb közös osztó (LNKO)]]
 [[Legkisebb közös többszörös (LKKT)]]
 
+[[Asszociáltság]]

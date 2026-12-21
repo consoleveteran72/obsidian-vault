@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "92e077e8ece3e5f1",
+        "id": "811bf0a3ebd7a867",
         "type": "tabs",
         "children": [
           {
-            "id": "123084d8dc3db933",
+            "id": "6b89c6f927a2a151",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Summary.md",
+                "file": "Permanent notes/Asszociáltság.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Summary"
+              "title": "Asszociáltság"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "közep",
+                "query": "tag:#diofantosz",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -183,39 +183,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "123084d8dc3db933",
+  "active": "c14d413f1da6c7a9",
   "lastOpenFiles": [
-    "Fleeting notes/Arandr.md",
-    "Summary.md",
-    "Fleeting notes/Network manager.md",
-    "Fleeting notes/Rust book.md",
-    "Fleeting notes/Set keyboard language.md",
-    "Fleeting notes/Rust dashboard.md",
-    "Fleeting notes/Bluetooth control.md",
-    "Fleeting notes/Arch fan_curves.md",
-    "Fleeting notes/Asus controls.md",
-    "Fleeting notes/Hardware control.md",
+    "Permanent notes/Relatív prímek.md",
+    "Permanent notes/Relatív prímekre való redukálás.md",
     "Organizational tools/Indexes/Index - Diszkrét matematika.md",
-    "Organizational tools/Indexes/Index - Kalkulus.md",
-    "Organizational tools/Indexes/Index - Lineáris algebra.md",
-    "Organizational tools/Indexes/Index - Terminal.md",
+    "Permanent notes/Asszociáltság.md",
     "Organizational tools/Untitled.base",
-    "Permanent notes/A komplex számok halmaza.md",
     "Permanent notes/A komplex számok felépítése.md",
-    "Permanent notes/Komplex számok konjugáltja és abszolútértéke.md",
+    "Permanent notes/Descartes-szorzat.md",
+    "Permanent notes/Egész számok jelölése.md",
+    "Permanent notes/Execute bash files.md",
+    "Permanent notes/Halmaz, elem, részhalmaz.md",
+    "Permanent notes/Halmazműveleti azonosságok.md",
+    "Permanent notes/Két kongruenciából álló rendszer megoldása.md",
+    "Permanent notes/Kétismeretlenes diofantoszi egyenlet megoldhatósága.md",
+    "Permanent notes/Kongruencia megoldhatóság feltétel.md",
+    "Permanent notes/Kongruencia egyszerűsítése egy tényezővel.md",
     "Permanent notes/Gauss-féle számsík.md",
-    "Permanent notes/Komplex számok kanonikus alakja.md",
-    "Images/Gauss-féle számsík.md",
-    "Excalidraw/Drawing 2026-10-19 16.48.07.excalidraw.md",
+    "Permanent notes/Euklidész lemmája - általánosabb alak.md",
+    "Permanent notes/Euklidész lemmája - relatív prímekre.md",
+    "Permanent notes/Euklidész algoritmusa.md",
+    "Permanent notes/Két egész szám asszociáltsága.md",
+    "Permanent notes/LNKO tulajdonságai.md",
+    "Permanent notes/lnko és lkkt jelölés.md",
+    "Permanent notes/Print this directory.md",
+    "Permanent notes/Oszthatóság Alaptulajdonságai.md",
+    "Permanent notes/Legnagyobb közös osztó (LNKO).md",
+    "Permanent notes/Hányados és maradék fogalma.md",
+    "Source Notes/Matek/AlgebraJegyzet_2011.pdf",
     "Images/cos.png",
-    "Excalidraw/Drawing 2026-10-19 16.47.05.excalidraw.md",
-    "Excalidraw/Drawing 2026-10-19 16.46.11.excalidraw.md",
     "Permanent notes/screenshot_2026-10-19_16 43 11.png",
     "Untitled.canvas",
     "Excalidraw",
-    "Permanent notes/Szokásos számolási szabályok.md",
-    "Permanent notes/Komplex számok létezése és egyértelműsége.md",
-    "Permanent notes/Test fogalma.md",
     "Source Notes/Latex/Letx suite greek words cheatsheet.png",
     "Source Notes/Latex/Latex suite cheatsheet.png",
     "Source Notes/Matek/Elit oktatás - emelt matek felkészítő/Sorozatok",
@@ -230,7 +230,6 @@
     "Fleeting notes",
     "Permanent notes",
     "Notes/Matek/kozepsuli dolgozatok/3.o_2.jpg",
-    "Notes/Matek/Derivative/derivalttablazat.pdf",
-    "Source Notes/Web-dev/CSS"
+    "Notes/Matek/Derivative/derivalttablazat.pdf"
   ]
 }
