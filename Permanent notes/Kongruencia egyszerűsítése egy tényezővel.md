@@ -36,6 +36,5 @@ Megjegyzés: Ha $c$ és $m$ relatív prímek ($\text{Inko}(c, m) = 1$), akkor a 
 Related concepts:
 [[Index - Diszkrét matematika]]
 [[Kongruencia megoldhatóság feltétel]]
-[[Kétismeretlenes diofantoszi egyenlet megoldhatósága]]
 
 Source:

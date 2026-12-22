@@ -8,7 +8,6 @@ Az $a x \equiv b \pmod m$ kongruencia átírható egy kétismeretlenes Diophanto
 
 $$a x - m y = b$$
 
-És [[Kétismeretlenes diofantoszi egyenlet megoldhatósága]] alapján vizsgáljuk.
 
 Related concepts:
 [[Index - Diszkrét matematika]]
