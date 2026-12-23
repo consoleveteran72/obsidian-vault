@@ -4,67 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "4d089b81b3796f1d",
+        "id": "43070e0494e144d7",
         "type": "tabs",
         "children": [
           {
-            "id": "ddcad5fbd370ca64",
+            "id": "41313be8cad985ee",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Behelyettesítési tétel.md",
+                "file": "Univerzális és egzisztenciális kvantifikáció.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Behelyettesítési tétel"
+              "title": "Univerzális és egzisztenciális kvantifikáció"
             }
           },
           {
-            "id": "b734a8445755ac5f",
+            "id": "ca1a5e1dde8fe242",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Formula negálása.md",
+                "file": "Függvény.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Formula negálása"
-            }
-          },
-          {
-            "id": "141787a7cc665ea1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Diszjunktív normálforma.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Diszjunktív normálforma"
-            }
-          },
-          {
-            "id": "21ee723bf6ed6ed6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teljes DNF létezése és egyértelműsége.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Teljes DNF létezése és egyértelműsége"
+              "title": "Függvény"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -226,20 +198,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "21ee723bf6ed6ed6",
+  "active": "ca1a5e1dde8fe242",
   "lastOpenFiles": [
-    "Diszjunktív normálforma.md",
-    "Teljes DNF létezése és egyértelműsége.md",
-    "Igazságtáblázat.md",
-    "Összetett ítéletek.md",
-    "Ítélet fogalma.md",
-    "Helyettesítési tétel.md",
-    "Formula negálása.md",
-    "Alap logikai ekvivalenciák.md",
-    "Ítéletváltozó.md",
-    "Logikai ekvivalencia.md",
-    "Behelyettesítési tétel.md",
-    "Részformula.md",
+    "Univerzális és egzisztenciális kvantifikáció.md",
+    "Függvény.md",
+    "Prédikátum, individuumváltozó, individuumtartomány.md",
+    "Permanent notes/Alap logikai ekvivalenciák.md",
+    "Permanent notes/Teljes DNF létezése és egyértelműsége.md",
+    "Permanent notes/Diszjunktív normálforma.md",
+    "Permanent notes/Igazságtáblázat.md",
+    "Permanent notes/Összetett ítéletek.md",
+    "Permanent notes/Ítélet fogalma.md",
+    "Permanent notes/Helyettesítési tétel.md",
+    "Permanent notes/Formula negálása.md",
+    "Permanent notes/Ítéletváltozó.md",
+    "Permanent notes/Logikai ekvivalencia.md",
+    "Permanent notes/Behelyettesítési tétel.md",
+    "Permanent notes/Részformula.md",
     "Permanent notes/A Számelmélet Alaptétele.md",
     "Permanent notes/Euklidész algoritmusa.md",
     "Permanent notes/Felbonthatatlan és felbontható számok.md",
@@ -251,9 +226,6 @@
     "Permanent notes/Maradékos osztás.md",
     "Permanent notes/Lineáris kongruencia.md",
     "Permanent notes/A komplex számok felépítése.md",
-    "Permanent notes/Euklidész lemmája - relatív prímekre.md",
-    "Permanent notes/Két egész szám asszociáltsága.md",
-    "Permanent notes/Lineáris kongruencia-rendszer.md",
     "Permanent notes/screenshot_2026-10-19_16 43 11.png",
     "Organizational tools/Untitled.base",
     "Source Notes/Matek/AlgebraJegyzet_2011.pdf",
