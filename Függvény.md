@@ -17,5 +17,6 @@ Az egész számok halmazán a következő kifejezések függvények:
 
 Related concepts:
 [[Index - Diszkrét matematika]]
+[[Prédikátum, individuumváltozó, individuumtartomány]]
 
 Source:

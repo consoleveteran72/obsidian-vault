@@ -41,6 +41,6 @@ Igazak a következő logikai ekvivalenciák. $\to$ és $\leftrightarrow$ alaptul
 
 Related concepts:
 [[Index - Diszkrét matematika]]
-[[Logikai ekvivalencia]]
+[[Permanent notes/Logikai ekvivalencia]]
 
 Source:

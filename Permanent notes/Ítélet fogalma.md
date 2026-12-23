@@ -1,5 +1,5 @@
 Date: 2026-12-22
-Tags: #definíció, #logika
+Tags: #definíció, #logika, #ítéletkalkulus
 
 ## Definíció
 

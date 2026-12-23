@@ -8,31 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "41313be8cad985ee",
+            "id": "312f1d9cae9f10f9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Univerzális és egzisztenciális kvantifikáció.md",
+                "file": "Kompaktsági tétel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Univerzális és egzisztenciális kvantifikáció"
+              "title": "Kompaktsági tétel"
             }
           },
           {
-            "id": "ca1a5e1dde8fe242",
+            "id": "2a64957ae220e575",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Függvény.md",
+                "file": "Gráfok összefüggőségének kifejezhetetlensége.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Függvény"
+              "title": "Gráfok összefüggőségének kifejezhetetlensége"
             }
           }
         ],
@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Legyen F*",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -198,34 +198,34 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ca1a5e1dde8fe242",
+  "active": "2a64957ae220e575",
   "lastOpenFiles": [
-    "Univerzális és egzisztenciális kvantifikáció.md",
+    "Kompaktsági tétel.md",
+    "Gráfok összefüggőségének kifejezhetetlensége.md",
+    "Bizonyítások.md",
+    "Kielégíthetőség következményei.md",
+    "Kielégíthetőség.md",
+    "Logikai következmény, premissza és konklúzió.md",
+    "Negáció bevitelének tétele.md",
+    "Permanent notes/Ítélet fogalma.md",
+    "Permanent notes/Összetett ítéletek.md",
+    "Részformula helyettesítési tétel.md",
+    "Függvényjelek és predikátumjelek interpretációja.md",
+    "Logikai ekvivalencia.md",
+    "Alapvető logikai ekvivalenciák.md",
+    "Behelyettesítési tétel (logikai ekvivalenciára).md",
+    "Kvantor hatásköre, szabad és kötött változó, zárt formula.md",
+    "Predikátumkalkulus kifejezései és formulái.md",
     "Függvény.md",
+    "Univerzális és egzisztenciális kvantifikáció.md",
     "Prédikátum, individuumváltozó, individuumtartomány.md",
     "Permanent notes/Alap logikai ekvivalenciák.md",
     "Permanent notes/Teljes DNF létezése és egyértelműsége.md",
     "Permanent notes/Diszjunktív normálforma.md",
     "Permanent notes/Igazságtáblázat.md",
-    "Permanent notes/Összetett ítéletek.md",
-    "Permanent notes/Ítélet fogalma.md",
     "Permanent notes/Helyettesítési tétel.md",
     "Permanent notes/Formula negálása.md",
     "Permanent notes/Ítéletváltozó.md",
-    "Permanent notes/Logikai ekvivalencia.md",
-    "Permanent notes/Behelyettesítési tétel.md",
-    "Permanent notes/Részformula.md",
-    "Permanent notes/A Számelmélet Alaptétele.md",
-    "Permanent notes/Euklidész algoritmusa.md",
-    "Permanent notes/Felbonthatatlan és felbontható számok.md",
-    "Permanent notes/Hányados és maradék fogalma.md",
-    "Permanent notes/Legkisebb közös többszörös (LKKT).md",
-    "Permanent notes/Prímszámtétel.md",
-    "Permanent notes/Multiplikatív inverz létezése.md",
-    "Permanent notes/Maradékosztályokon való műveletek.md",
-    "Permanent notes/Maradékos osztás.md",
-    "Permanent notes/Lineáris kongruencia.md",
-    "Permanent notes/A komplex számok felépítése.md",
     "Permanent notes/screenshot_2026-10-19_16 43 11.png",
     "Organizational tools/Untitled.base",
     "Source Notes/Matek/AlgebraJegyzet_2011.pdf",

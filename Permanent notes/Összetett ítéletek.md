@@ -1,5 +1,5 @@
 Date: 2026-12-22
-Tags: #definíció, #tétel
+Tags: #definíció, #ítéletkalkulus
 
 ## Definíció
 
