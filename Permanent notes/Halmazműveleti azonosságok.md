@@ -1,6 +1,6 @@
 
 Date: 2026-09-28
-Tags: #halmazok
+Tags: #halmaz
 
 ## A legfontosabb azonosságok:
 

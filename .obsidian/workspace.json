@@ -4,39 +4,62 @@
     "type": "split",
     "children": [
       {
-        "id": "43070e0494e144d7",
+        "id": "fe953bcb0b7ce598",
         "type": "tabs",
         "children": [
           {
-            "id": "312f1d9cae9f10f9",
+            "id": "524653f5d6641cf3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kompaktsági tétel.md",
+                "file": "Halmaz végessége.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Kompaktsági tétel"
+              "title": "Halmaz végessége"
             }
           },
           {
-            "id": "2a64957ae220e575",
+            "id": "e9e90fc851cae816",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gráfok összefüggőségének kifejezhetetlensége.md",
+                "file": "Injektív leképezés jelölése.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Gráfok összefüggőségének kifejezhetetlensége"
+              "title": "Injektív leképezés jelölése"
+            }
+          },
+          {
+            "id": "c3d9fddd14b53e52",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Schröder–Bernstein-tétel.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Schröder–Bernstein-tétel"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -70,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Legyen F*",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -198,34 +221,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2a64957ae220e575",
+  "active": "c3d9fddd14b53e52",
   "lastOpenFiles": [
-    "Kompaktsági tétel.md",
-    "Gráfok összefüggőségének kifejezhetetlensége.md",
-    "Bizonyítások.md",
-    "Kielégíthetőség következményei.md",
-    "Kielégíthetőség.md",
-    "Logikai következmény, premissza és konklúzió.md",
-    "Negáció bevitelének tétele.md",
-    "Permanent notes/Ítélet fogalma.md",
-    "Permanent notes/Összetett ítéletek.md",
-    "Részformula helyettesítési tétel.md",
-    "Függvényjelek és predikátumjelek interpretációja.md",
-    "Logikai ekvivalencia.md",
-    "Alapvető logikai ekvivalenciák.md",
-    "Behelyettesítési tétel (logikai ekvivalenciára).md",
-    "Kvantor hatásköre, szabad és kötött változó, zárt formula.md",
-    "Predikátumkalkulus kifejezései és formulái.md",
-    "Függvény.md",
-    "Univerzális és egzisztenciális kvantifikáció.md",
-    "Prédikátum, individuumváltozó, individuumtartomány.md",
-    "Permanent notes/Alap logikai ekvivalenciák.md",
-    "Permanent notes/Teljes DNF létezése és egyértelműsége.md",
-    "Permanent notes/Diszjunktív normálforma.md",
-    "Permanent notes/Igazságtáblázat.md",
-    "Permanent notes/Helyettesítési tétel.md",
-    "Permanent notes/Formula negálása.md",
-    "Permanent notes/Ítéletváltozó.md",
+    "Injektív leképezés jelölése.md",
+    "Schröder–Bernstein-tétel.md",
+    "Halmaz végessége.md",
+    "Cantor-tétel.md",
+    "Valós számok halmazának számossága.md",
+    "Valós számok halmazának számossága, Cantor-féle átlós módszer.md",
+    "Racionális számok számossága.md",
+    "Természetes számok Descartes-szorzatának megszámlálhatósága.md",
+    "Természetes és egész számok halmazának számossága.md",
+    "Halmaz megszámlálhatósága.md",
+    "Véges, megszámlálhatóan végtelen, kontinuum számosság.md",
+    "Függvényhalmaz azonosság.md",
+    "Függvényhalmaz számossága.md",
+    "Descartes-szorzat számossága.md",
+    "Halmaz permutációinak száma.md",
+    "K-elemű részhalmazok száma.md",
+    "Hatványhalmaz számossága.md",
+    "Diszjunkt halmazok uniójának számossága.md",
+    "Halmazok számosságára vonatkozó alaptulajdonságok.md",
+    "Halmazok számossága.md",
+    "Megfeleltetések szorzata.md",
+    "Inverz fogalma.md",
+    "Értelmezési tartomány és értékkészlet.md",
+    "Megfeleltetés kép.png",
+    "Megfeleltetés, indulási és érkezési halmaz.md",
+    "Hatványhalmaz.md",
+    "Descartes-szorzat.md",
     "Permanent notes/screenshot_2026-10-19_16 43 11.png",
     "Organizational tools/Untitled.base",
     "Source Notes/Matek/AlgebraJegyzet_2011.pdf",
@@ -245,7 +269,6 @@
     "Untitled",
     "Fleeting notes",
     "Permanent notes",
-    "Notes/Matek/kozepsuli dolgozatok/3.o_2.jpg",
     "Notes/Matek/Derivative/derivalttablazat.pdf"
   ]
 }

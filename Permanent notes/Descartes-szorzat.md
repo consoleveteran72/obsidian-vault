@@ -1,5 +1,5 @@
 Date: 2026-09-28
-Tags: #halmazok, #definíció
+Tags: #halmaz, #definíció
 
 # Definíció
  Az $A$ és $B$ halmazok *Descartes-szorzata*
